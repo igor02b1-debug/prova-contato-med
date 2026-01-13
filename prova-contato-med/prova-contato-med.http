@@ -1,0 +1,6 @@
+@prova_contato_med_HostAddress = http://localhost:5223
+
+GET {{prova_contato_med_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
